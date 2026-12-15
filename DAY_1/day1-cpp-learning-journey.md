@@ -7,7 +7,7 @@
 
 A program is a set of instructions that tells a computer what to do. Programming means expressing a solution as instructions a computer can execute.
 
-## 2. Your first C++ program
+## 2. Your first C++ program!
 
 Save this as `hello_world.cpp`:
 
@@ -90,7 +90,7 @@ A programming environment is the collection of tools used to create, build, run,
 | Run-time | A problem occurs while the program runs | An operation fails during execution |
 | Logic | Program runs but produces the wrong result | Incorrect formula |
 
-## 7. Exercises
+## 7. Exercises:
 
 1. Write a program that prints:
    ```text

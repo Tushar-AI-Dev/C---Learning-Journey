@@ -24,7 +24,7 @@ int main()
     std::cout<<"cube of b: "<<(b*b*b)<<"\n";
 
 
-    
+   
     std::cout<<"Square root of a: "<<(sqrt(a))<<"\n";
     std::cout<<"Square root of b: "<<(sqrt(b))<<"\n";
 }
