@@ -332,7 +332,7 @@ Square root: 5
 
 Note: `sqrt()` expects a non-negative input for a real-valued result. Try a negative input only as an experiment in observing program behaviour; handling invalid input is a topic to revisit later.
 
-## 8. Day 3 exercises
+## 8. Day 3 exercises:
 
 Create a `DAY_3` folder and solve each exercise in a separate `.cpp` file.
 
